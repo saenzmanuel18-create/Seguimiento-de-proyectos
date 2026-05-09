@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "project-thumb-1",
+      "description": "Modern office space",
+      "imageUrl": "https://picsum.photos/seed/project1/800/400",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "project-thumb-2",
+      "description": "Team collaboration",
+      "imageUrl": "https://picsum.photos/seed/project2/800/400",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "avatar-1",
+      "description": "User profile 1",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "User profile 2",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
+}
